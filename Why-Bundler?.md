@@ -175,7 +175,7 @@ public class DisplayActivity extends Activity {
 }
 ```
 
-And now `DisplayActivity` can be started from `PostActivity` as follows:
+No more intent keys, no intent parsing. All that code is generated for you. And now `DisplayActivity` can be started from `PostActivity` as follows:
 
 ```java
 public class PostActivity extends Activity implement View.OnClickListener {
@@ -183,7 +183,7 @@ public class PostActivity extends Activity implement View.OnClickListener {
     // same code as the initial version
 
     public void onClick(View v) {
-        Bundler.diplayActivity(title.getText().toString(),
+        Bundler.displayActivity(title.getText().toString(),
                                content.getText().toString(),
                                getTimeAsString())
                                .start();
@@ -204,4 +204,4 @@ using this library in this app:
 and this library [Portal](https://github.com/workarounds/portal).
 
 Please create issues or comment on this reddit thread for suggestions:
-[reddit post]()
+[reddit post](https://redd.it/413a36)
