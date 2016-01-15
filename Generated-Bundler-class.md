@@ -1,3 +1,4 @@
+```java
 public class Bundler {
   public static void inject(BookDetailActivity bookDetailActivity) {
     BookDetailActivityBundler.Parser parser = BookDetailActivityBundler.parse(bookDetailActivity.getIntent());
@@ -18,3 +19,4 @@ public class Bundler {
     BookDetailActivityBundler.restoreState(bookDetailActivity, bundle);
   }
 }
+```
