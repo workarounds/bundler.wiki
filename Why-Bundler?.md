@@ -200,7 +200,7 @@ The objective of the library is to help make type safe ways to start and create 
 fragments a breeze (as easy as defining annotated fields). Reviews of the API, comments and suggestions on
 how to make it better, help with docs, testing and any sort of PRs in general are welcome. We're currently
 using this library in this app:
-[Define](https://play.google.com/apps/publish/?dev_acc=04786613567846403539#MarketListingPlace:p=in.workarounds.define)
+[Define](https://play.google.com/store/apps/details?id=in.workarounds.define)
 and this library [Portal](https://github.com/workarounds/portal).
 
 Please create issues or comment on this reddit thread for suggestions:
